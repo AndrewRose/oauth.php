@@ -1,6 +1,5 @@
 [default]
-redirectUri = https://<your domain>/oauth.php
-uri = https://<your domain>/login.php
+redirectUri[andrewrose.co.uk] = https://andrewrose.co.uk/oauth.php ;update to your domain(s)!
 
 [google] ; https://console.cloud.google.com
 enabled = true;
